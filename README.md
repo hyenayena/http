@@ -6,6 +6,7 @@ An HTTP client for yena. Other modules send requests through its public entry in
 |---|---|
 | Category | `connector` |
 | Commands | `http` |
+| Skill | [SKILL.md](SKILL.md), how an assistant uses it |
 | Depends on | `core` (`sanitizeBlock` from its kit `text.ts`, through `src/kit.ts`) |
 | npm | `undici` ^8, `node-html-markdown` ^2, `node-html-parser` ^6, installed by the manifest's `install` script into the module's own `node_modules` |
 | Data | none |

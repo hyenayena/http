@@ -1,7 +1,8 @@
 {
 	"name": "http",
-	"version": "0.4.5",
+	"version": "0.4.6",
 	"category": "connector",
+	"skill": "SKILL.md",
 	"description": "HTTP client for modules and the assistant: all methods, custom headers and bodies, parallel batches, HTML pages shown as Markdown, private addresses blocked",
 	"runtime": "node",
 	"entry": "src/index.ts",
