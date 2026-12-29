@@ -1,11 +1,12 @@
 {
 	"name": "http",
-	"version": "0.4.6",
+	"version": "0.4.7",
 	"category": "connector",
-	"skill": "SKILL.md",
+	"skills": ["skills/http/SKILL.md"],
 	"description": "HTTP client for modules and the assistant: all methods, custom headers and bodies, parallel batches, HTML pages shown as Markdown, private addresses blocked",
 	"runtime": "node",
 	"entry": "src/index.ts",
+	"host": "^0.11.7",
 	"install": "npm install --prefix . --omit=dev --no-audit --no-fund",
 	"export": {"deny": []},
 	"dependencies": {

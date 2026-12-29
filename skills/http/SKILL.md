@@ -1,6 +1,7 @@
 ---
 name: http
 description: Send HTTP requests to public addresses and read web pages in full as Markdown with the http console command - any method, headers, JSON or file bodies. Use to read a whole page or documentation, or to call a public API, instead of curl or wget.
+commands: http
 ---
 
 # HTTP
