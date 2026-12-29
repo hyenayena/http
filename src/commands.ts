@@ -5,7 +5,7 @@ import {isMethod, parseCall} from './args.js';
 import type {HttpClient} from './client/client.js';
 import {HttpError, HTTP_METHODS, type HttpResponse} from './client/types.js';
 import {htmlToMarkdown, isHtml} from './html/markdown.js';
-import {sanitizeBlock} from './kit.js';
+import {sanitizeBlock} from './deps/core.js';
 
 export type CommandDeps = {
 	client: () => HttpClient;
@@ -108,6 +108,7 @@ function pageOf(text: string, from: number): {text: string; end: number} {
 
 async function readBodyFile(file: string, cwd: string): Promise<Uint8Array> {
 	const full = path.resolve(cwd, file);
+	// quiet: the next line says that there is no such file
 	const info = await stat(full).catch(() => undefined);
 	if (!info?.isFile()) throw new Error(`No such file: ${file}`);
 	if (info.size > MAX_BODY_FILE) throw new Error(`Body file is larger than ${formatSize(MAX_BODY_FILE)}`);

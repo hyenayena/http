@@ -55,6 +55,7 @@ function absolutize(root: HTMLElement, base: URL | undefined): void {
 			try {
 				el.setAttribute(attr, new URL(value, base).href);
 			} catch {
+				// quiet: not a URL: the link stays as it was
 			}
 		}
 	}
